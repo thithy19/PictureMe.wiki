@@ -61,4 +61,4 @@ Lien de téléchargement : https://github.com/thithy19/PictureMe
   - Header HTTP:
     - title: String
     - image: String
--Ressource sortante: HTML
+- Ressource sortante: HTML
