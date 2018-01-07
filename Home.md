@@ -12,7 +12,7 @@ Lien de téléchargement : https://github.com/thithy19/PictureMe
 
 ## Documentation API REST
 
-### Adresse : "/"
+**Adresse :_ "/"_**
 - Verbe HTTP : GET
 - Ressource entrante:
   - Header HTTP:
