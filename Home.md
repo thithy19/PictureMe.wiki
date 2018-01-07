@@ -1,4 +1,4 @@
-Welcome to the PictureMe wiki!
+* Welcome to the PictureMe wiki!
 # Picture Me
 ## Description
 
@@ -12,35 +12,35 @@ Lien de téléchargement : https://github.com/thithy19/PictureMe
 
 ## Documentation API REST
 
-Adresse:"/"
-Verbe HTTP : GET
-Ressource entrante:
- - Header HTTP:
-   - email: Email
-   - password: String
-Ressource sortante: HTML
+# Adresse:"/"
+- Verbe HTTP : GET
+- Ressource entrante:
+  - Header HTTP:
+    - email: Email    
+    - password: Strg
+- Ressource sortante: HTML
 
-Adresse:"/connexion"
+# Adresse:"/connexion"
 Verbe HTTP : POST
 Ressource entrante:
 Ressource sortante: HTML
 
-Adresse:"/mesamis"
+# Adresse:"/mesamis"
 Verbe HTTP : GET
 Ressource entrante:
 Ressource sortante: HTML
 
-Adresse:"/mesinformations"
+# Adresse:"/mesinformations"
 Verbe HTTP : GET
 Ressource entrante:
 Ressource sortante: HTML
 
-Adresse:"/inscription"
+# Adresse:"/inscription"
 Verbe HTTP : GET
 Ressource entrante:
 Ressource sortante: HTML
 
-Adresse:"/inscription"
+# Adresse:"/inscription"
 Verbe HTTP : POST
 Ressource entrante:
  - Header HTTP:
@@ -50,12 +50,12 @@ Ressource entrante:
    - password: String
 Ressource sortante: HTML
 
-Adresse:"/upload"
+# Adresse:"/upload"
 Verbe HTTP : GET
 Ressource entrante:
 Ressource sortante: HTML
 
-Adresse:"/upload"
+# Adresse:"/upload"
 Verbe HTTP : POST
 Ressource entrante:
  - Header HTTP:
