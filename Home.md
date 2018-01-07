@@ -21,14 +21,14 @@ Lien de téléchargement : https://github.com/thithy19/PictureMe
 - Ressource sortante: 
   - Response 200 + HTML
 
-### Adresse : "/connexion"
+**Adresse : _"/connexion"_**
 - Verbe HTTP : GET
 - Ressource entrante:
 - Ressource sortante: 
   - Response 200 + HTML si variable de session détruite
   - Response 404 si erreur de destruction de la variable de session
 
-### Adresse : "/connexion"
+**Adresse : _"/connexion"_**
 - Verbe HTTP : POST
 - Ressource entrante:
   - Header HTTP:
@@ -38,34 +38,34 @@ Lien de téléchargement : https://github.com/thithy19/PictureMe
   - Response 201 + HTML si user bien authentifié
   - Response 401 + HTML si user non authentifié
 
-### Adresse : "/accueil"
+**Adresse : _"/accueil"_**
 - Verbe HTTP : GET
 - Ressource entrante:
 - Ressource sortante:
   - Response 200 + HTML si les photos sont récupérées de la base de données
   - Response 404 + HTML si les photos ne sont pas récupérées de la base de données
 
-### Adresse : "/mesamis"
+**Adresse : _"/mesamis"_**
 - Verbe HTTP : GET
 - Ressource entrante:
 - Ressource sortante:
   - Response 200 + HTML si les amis sont récupérées de la base de données
   - Response 404 + HTML si les amis ne sont pas récupérées de la base de données
 
-### Adresse : "/mesinformations"
+**Adresse : _"/mesinformations"_**
 - Verbe HTTP : GET
 - Ressource entrante:
 - Ressource sortante:
   - Response 200 + HTML si les informations sont récupérées de la base de données
   - Response 404 + HTML si les informations ne sont pas récupérées de la base de données
 
-### Adresse : "/inscription"
+**Adresse : _"/inscription"_**
 - Verbe HTTP : GET
 - Ressource entrante:
 - Ressource sortante:
   - Response 200 + HTML 
 
-### Adresse:"/inscription"
+**Adresse:_"/inscription"_**
 - Verbe HTTP : POST
 - Ressource entrante:
     - name: String (nom de l'utilisateur à enregistrer)
@@ -77,14 +77,13 @@ Lien de téléchargement : https://github.com/thithy19/PictureMe
   - Response 404 + HTML si l'user n'est pas crée pour diverses raisons (existe déjà, mot de passe de confirmation différente...)
   - Response 200 + HTML si l'user est correctement crée
 
-### Adresse : "/upload"
+**Adresse : _"/upload"_**
 - Verbe HTTP : GET
 - Ressource entrante:
 - Ressource sortante:
   - Response 200 + HTML 
 
-
-### Adresse : "/upload"
+**Adresse : _"/upload"_**
 - Verbe HTTP : POST
 - Ressource entrante:
     - title: String
