@@ -17,10 +17,18 @@ Lien de téléchargement : https://github.com/thithy19/PictureMe
 - Ressource entrante:
   - Header HTTP:
     - email: Email    
-    - password: Strg
+    - password: String
 - Ressource sortante: HTML
 
 ### Adresse : "/connexion"
+- Verbe HTTP : POST
+- Ressource entrante:
+  - Header HTTP:
+    - email: Email
+    - password: String
+- Ressource sortante: HTML
+
+### Adresse : "/accueil"
 - Verbe HTTP : POST
 - Ressource entrante:
 - Ressource sortante: HTML
@@ -43,11 +51,10 @@ Lien de téléchargement : https://github.com/thithy19/PictureMe
 ### Adresse:"/inscription"
 - Verbe HTTP : POST
 - Ressource entrante:
-  - Header HTTP:
-    - name: String
-    - email: Email
-    - pseudo: String
-    - password: String
+    - name: String (nom de l'utilisateur à enregistrer)
+    - email: Email (email de l'utilisateur à enregistrer)
+    - pseudo: String (pseudo de l'utilisateur à enregistrer)
+    - password: String (mot de passe de l'utilisateur à enregistrer)
 -Ressource sortante: HTML
 
 ### Adresse : "/upload"
@@ -58,7 +65,6 @@ Lien de téléchargement : https://github.com/thithy19/PictureMe
 ### Adresse : "/upload"
 - Verbe HTTP : POST
 - Ressource entrante:
-  - Header HTTP:
     - title: String
     - image: String
 - Ressource sortante: HTML
