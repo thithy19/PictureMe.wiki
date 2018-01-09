@@ -99,3 +99,11 @@ Lien de téléchargement : https://github.com/thithy19/PictureMe
 - Ressource sortante:
   - Response 404 + HTML si erreur lors de la suppression
   - Response 200 + HTML si la photo est bien supprimé
+
+**Adresse : _"/photo/edit/:id"_**
+- Verbe HTTP : PUT
+- Ressource entrante:
+    - id: String
+- Ressource sortante:
+  - Response 404 + HTML si erreur lors de la modification
+  - Response 200 + HTML si la photo est bien modifié
