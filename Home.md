@@ -91,3 +91,11 @@ Lien de téléchargement : https://github.com/thithy19/PictureMe
 - Ressource sortante:
   - Response 404 + HTML si erreur lors de l'upload de la photo pour diverses raisons (aucune photo sélectionnée, photo non insérée dans la base de données, ...)
   - Response 200 + HTML si la photo est bien enregistrée
+
+**Adresse : _"/photo/delete/:id"_**
+- Verbe HTTP : DELETE
+- Ressource entrante:
+    - id: String
+- Ressource sortante:
+  - Response 404 + HTML si erreur lors de la suppression
+  - Response 200 + HTML si la photo est bien supprimé
